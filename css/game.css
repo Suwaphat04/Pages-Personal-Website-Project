@@ -1,0 +1,141 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  text-align: center;
+  background: linear-gradient(135deg, #f6d365,  #fff3b0);
+  color: #2c2c2c;
+}
+
+nav {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.info {
+  font-size: 20px;
+}
+
+#gameArea {
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  position: relative;
+  border-radius: 15px;
+  background: rgba(0,0,0,0.05);
+  border: 3px solid #6b5b3e;
+}
+
+.box {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  cursor: pointer;
+  border-radius: 10px;
+  background: red;
+  transition: 0.1s;
+}
+
+.box:hover {
+  transform: scale(1.1);
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #00c6ff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #1e3c50;
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+
+}
+.btn.exit {
+  background: #ff4d4d;
+  color: white;
+  margin-left: 10px;
+}
+
+.btn.exit:hover {
+  background: #ff1a1a;
+}
+
+.explode {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff, #00c6ff, transparent);
+  animation: boom 0.4s ease-out;
+  pointer-events: none;
+}
+
+@keyframes boom {
+  from {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  to {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  #gameArea {
+    width: 300px;
+    height: 300px;
+  }
+
+  .cv-container {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .profile {
+    width: 120px;
+    height: 120px;
+  }
+}
+
